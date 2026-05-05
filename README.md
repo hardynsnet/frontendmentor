@@ -23,8 +23,8 @@ Esta es mi solución al [QR code component challenge en Frontend Mentor](https:/
 
 ### Links
 
-- Solution URL: [Agregar URL de la solución](https://your-solution-url.com)
-- Live Site URL: [Agregar URL del sitio](https://your-live-site-url.com)
+- Solution URL: [Agregar URL de la solución](https://www.frontendmentor.io/solutions/qr-code-frontendmentor-7TSIHfPtXp)
+- Live Site URL: [Agregar URL del sitio](https://fronthdnqr.netlify.app/)
 
 ## Mi proceso
 
